@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Environment variables / secrets
+.env
+*.pem
+*.key
+credentials.json
+
+# Package / distribution
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# IDEs and editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+
+# Logs and reports
+logs/
+reports/
+*.log
+*.xml
+*.html
+
+# Test outputs
+*.pytest_cache/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local config (keep example files in repo instead)
+api_automation/config/config.yaml

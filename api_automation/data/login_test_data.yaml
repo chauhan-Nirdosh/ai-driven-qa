@@ -1,0 +1,35 @@
+positive:
+  _token: kbmpzvrg38k6joKcZ0RwbrcyrDULpN4NvG14Aitr
+  email: your_email@gmail.com
+  password: "your_password"
+  redirecturl: ""
+  g-recaptcha-response: ""
+  page_captcha: "1"
+  sixdigitcode: ""
+  otp: ""
+
+invalid_credentials:
+  _token: kbmpzvrg38k6joKcZ0RwbrcyrDULpN4NvG14Aitr
+  email: invalid.user@example.com
+  password: WrongPass123
+  redirecturl: ""
+  g-recaptcha-response: ""
+  page_captcha: "1"
+  sixdigitcode: ""
+  otp: ""
+
+empty_payload: {}
+
+missing_fields:
+  email: your_email@gmail.com
+  password: ""
+
+blank_scenario:
+  _token: ""
+  email: ""
+  password: ""
+  redirecturl: ""
+  g-recaptcha-response: ""
+  page_captcha: ""
+  sixdigitcode: ""
+  otp: ""
