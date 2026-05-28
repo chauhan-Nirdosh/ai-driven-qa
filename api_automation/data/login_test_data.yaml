@@ -1,5 +1,5 @@
 positive:
-  _token: kbmpzvrg38k6joKcZ0RwbrcyrDULpN4NvG14Aitr
+  _token: "your token"
   email: your_email@gmail.com
   password: "your_password"
   redirecturl: ""
@@ -9,7 +9,7 @@ positive:
   otp: ""
 
 invalid_credentials:
-  _token: kbmpzvrg38k6joKcZ0RwbrcyrDULpN4NvG14Aitr
+  _token: "your token"
   email: invalid.user@example.com
   password: WrongPass123
   redirecturl: ""
